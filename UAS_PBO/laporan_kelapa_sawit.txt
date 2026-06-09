@@ -1,0 +1,47 @@
+============================================================
+  LAPORAN ANALISIS PRODUKSI KELAPA SAWIT KALIMANTAN
+============================================================
+
+=== TREND ===
+  2010: 3874498.0
+  2011: 4602390.0
+  2012: 5797589.0
+  2013: 6655613.0
+  2014: 7300808.0
+  2015: 7621156.0
+  2016: 9800978.0
+  2017: 12078314.0
+  2018: 1518911.0
+  2019: 1869159.29
+  2020: 2478724.77136
+  2021: 2390556.0
+  2022: 2784251.0
+  2023: 2448397.0
+  2024: 2590140.36
+
+=== PROVINSI ===
+  Kalimantan Barat: 11733446.95
+  Kalimantan Tengah: 32959949.96999999
+  Kalimantan Selatan: 12195409.915
+  Kalimantan Timur: 15706396.53
+  Kalimantan Utara: 1216282.05636
+
+=== KABUPATEN ===
+  Kab. Kota Waringin Timur: 9506118.95
+  Kab. Seruyan: 7776584.3
+  Kab. Kota Waringin Barat: 7482607.5
+  Kab. Kota Baru: 6396759.39
+  Kab. Kutai Timur: 6309092.58
+  Kab. Paser: 3462748.03
+  Kab. Ketapang: 3305173.0
+  Kab. Tanah Bumbu: 2856282.52
+  Kab. Lamandau: 2811337.66
+  Kab. Sanggau: 2627309.0
+
+=== COMPARATOR ===
+  Kalimantan Barat: {'total': 11733446.95, 'jumlah_kabupaten': 14}
+  Kalimantan Tengah: {'total': 32959949.96999999, 'jumlah_kabupaten': 14}
+  Kalimantan Selatan: {'total': 12195409.915, 'jumlah_kabupaten': 13}
+  Kalimantan Timur: {'total': 15706396.53, 'jumlah_kabupaten': 10}
+  Kalimantan Utara: {'total': 1216282.05636, 'jumlah_kabupaten': 5}
+
